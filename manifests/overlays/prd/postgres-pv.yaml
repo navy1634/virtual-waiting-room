@@ -14,7 +14,7 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   storageClassName: ""
   hostPath:
-    path: /var/lib/prd-waiting-room/database
+    path: /var/lib/sandbox-waiting-room/database
     type: DirectoryOrCreate
   nodeAffinity:
     required:
@@ -23,4 +23,4 @@ spec:
             - key: kubernetes.io/hostname
               operator: In
               values:
-                - prd-server
+                - sandbox-server
